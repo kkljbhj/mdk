@@ -1,0 +1,139 @@
+T05E8 004:401.571   SEGGER J-Link V8.16 Log File
+T05E8 004:401.725   DLL Compiled: Feb 26 2025 12:07:26
+T05E8 004:401.739   Logging started @ 2025-11-15 06:47
+T05E8 004:401.753   Process: D:\keil\UV4\UV4.exe
+T05E8 004:401.775 - 4401.765ms 
+T05E8 004:401.796 JLINK_SetWarnOutHandler(...)
+T05E8 004:401.810 - 0.018ms 
+T05E8 004:401.827 JLINK_OpenEx(...)
+T05E8 004:403.443   
+  ***** Error: 
+T05E8 004:403.476   Cannot connect to J-Link.
+T05E8 004:403.693 - 1.866ms returns "Cannot connect to J-Link."
+T05E8 004:403.939 
+  ***** Warning: 
+T05E8 004:403.967 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T05E8 004:403.989 JLINK_GetHardwareVersion()
+T05E8 004:405.460   
+  ***** Error: 
+T05E8 004:419.083   Cannot connect to J-Link.
+T05E8 004:419.301 - 15.311ms 
+T05E8 009:927.856 JLINK_IsOpen()
+T05E8 009:927.878 - 0.029ms returns 0x00
+T05E8 009:927.885 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T05E8 009:928.696 - 0.810ms returns 0xFFFFFFFF
+T05E8 009:928.707 JLINK_EnableLog(...)
+T05E8 009:928.712 - 0.004ms 
+T05E8 009:928.718 JLINK_SetLogFile(...)
+T05E8 009:928.722 - 0.004ms 
+T05E8 009:928.727 JLINK_SetWarnOutHandler(...)
+T05E8 009:928.732 - 0.004ms 
+T05E8 009:928.738 JLINK_OpenEx(...)
+T05E8 009:930.295   
+  ***** Error: 
+T05E8 009:930.306   Cannot connect to J-Link.
+T05E8 009:930.488 - 1.750ms returns "Cannot connect to J-Link."
+T05E8 009:930.762 
+  ***** Warning: 
+T05E8 009:930.773 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T05E8 009:930.781 JLINK_GetHardwareVersion()
+T05E8 009:932.443   
+  ***** Error: 
+T05E8 009:932.458   Cannot connect to J-Link.
+T05E8 009:932.762 - 1.980ms 
+T05E8 012:463.242 JLINK_IsOpen()
+T05E8 012:463.265 - 0.022ms returns 0x00
+T05E8 012:463.271 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T05E8 012:464.154 - 0.882ms returns 0xFFFFFFFF
+T05E8 012:464.165 JLINK_EnableLog(...)
+T05E8 012:464.170 - 0.004ms 
+T05E8 012:464.175 JLINK_SetLogFile(...)
+T05E8 012:464.180 - 0.004ms 
+T05E8 012:464.186 JLINK_SetWarnOutHandler(...)
+T05E8 012:464.190 - 0.004ms 
+T05E8 012:464.195 JLINK_OpenEx(...)
+T05E8 012:466.226   
+  ***** Error: 
+T05E8 012:466.238   Cannot connect to J-Link.
+T05E8 012:466.405 - 2.209ms returns "Cannot connect to J-Link."
+T05E8 012:466.678 
+  ***** Warning: 
+T05E8 012:466.687 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T05E8 012:466.695 JLINK_GetHardwareVersion()
+T05E8 012:468.238   
+  ***** Error: 
+T05E8 012:468.248   Cannot connect to J-Link.
+T05E8 012:468.382 - 1.685ms 
+T05E8 013:811.902 JLINK_IsOpen()
+T05E8 013:811.922 - 0.018ms returns 0x00
+T05E8 013:811.926 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T05E8 013:812.726 - 0.799ms returns 0xFFFFFFFF
+T05E8 013:812.739 JLINK_EnableLog(...)
+T05E8 013:812.742 - 0.004ms 
+T05E8 013:812.749 JLINK_SetLogFile(...)
+T05E8 013:812.752 - 0.004ms 
+T05E8 013:812.758 JLINK_SetWarnOutHandler(...)
+T05E8 013:812.762 - 0.004ms 
+T05E8 013:812.768 JLINK_OpenEx(...)
+T05E8 013:814.376   
+  ***** Error: 
+T05E8 013:814.387   Cannot connect to J-Link.
+T05E8 013:814.555 - 1.787ms returns "Cannot connect to J-Link."
+T05E8 013:814.734 
+  ***** Warning: 
+T05E8 013:814.744 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T05E8 013:814.752 JLINK_GetHardwareVersion()
+T05E8 013:816.282   
+  ***** Error: 
+T05E8 013:816.293   Cannot connect to J-Link.
+T05E8 013:816.427 - 1.674ms 
+T05E8 015:345.603 JLINK_IsOpen()
+T05E8 015:345.621 - 0.017ms returns 0x00
+T05E8 015:345.627 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T05E8 015:346.438 - 0.811ms returns 0xFFFFFFFF
+T05E8 015:346.451 JLINK_EnableLog(...)
+T05E8 015:346.456 - 0.004ms 
+T05E8 015:346.461 JLINK_SetLogFile(...)
+T05E8 015:346.466 - 0.004ms 
+T05E8 015:346.470 JLINK_SetWarnOutHandler(...)
+T05E8 015:346.475 - 0.004ms 
+T05E8 015:346.482 JLINK_OpenEx(...)
+T05E8 015:347.950   
+  ***** Error: 
+T05E8 015:347.960   Cannot connect to J-Link.
+T05E8 015:348.131 - 1.649ms returns "Cannot connect to J-Link."
+T05E8 015:348.306 
+  ***** Warning: 
+T05E8 015:348.315 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T05E8 015:348.363 JLINK_GetHardwareVersion()
+T05E8 015:349.872   
+  ***** Error: 
+T05E8 015:349.883   Cannot connect to J-Link.
+T05E8 015:350.019 - 1.655ms 
+T05E8 016:718.288 JLINK_IsOpen()
+T05E8 016:718.307 - 0.018ms returns 0x00
+T05E8 016:718.314 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T05E8 016:719.184 - 0.871ms returns 0xFFFFFFFF
+T05E8 016:719.197 JLINK_EnableLog(...)
+T05E8 016:719.200 - 0.004ms 
+T05E8 016:719.206 JLINK_SetLogFile(...)
+T05E8 016:719.210 - 0.004ms 
+T05E8 016:719.216 JLINK_SetWarnOutHandler(...)
+T05E8 016:719.219 - 0.004ms 
+T05E8 016:719.226 JLINK_OpenEx(...)
+T05E8 016:720.755   
+  ***** Error: 
+T05E8 016:720.766   Cannot connect to J-Link.
+T05E8 016:720.966 - 1.740ms returns "Cannot connect to J-Link."
+T05E8 016:721.142 
+  ***** Warning: 
+T05E8 016:721.154 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T05E8 016:721.160 JLINK_GetHardwareVersion()
+T05E8 016:722.651   
+  ***** Error: 
+T05E8 016:722.661   Cannot connect to J-Link.
+T05E8 016:722.795 - 1.633ms 
+T05E8 019:629.012 JLINK_Close()
+T05E8 019:629.354 - 0.340ms
+T05E8 019:629.388   
+T05E8 019:629.392   Closed
